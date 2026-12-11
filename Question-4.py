@@ -1,9 +1,7 @@
-a = int(input())
+text = "google"
+reversed_text = text[::-1]
 
-initial_balance = 5000
-
-if a > initial_balance:
-    print("Insufficient balance")
-    
+if text == reversed_text:
+    print(f"'{text}' is a palindrome.")
 else:
-    print(f"Account Balance: {initial_balance - a}")
+    print(f"'{text}' is not a palindrome.")

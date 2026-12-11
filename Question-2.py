@@ -1,10 +1,11 @@
-list1 = [1,2,-8]
+import re
 
-sum1 = 0
+l1 = []
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 
-for i in list1:
-    sum1 += i
-    
-print(sum1)
-    
-    
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+
+print("Original list:", items)
+print("Words without 'e':", l1)

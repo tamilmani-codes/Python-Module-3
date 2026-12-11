@@ -1,10 +1,16 @@
-import re
-string = input()
+def remove(s, n):
+    a = ""
+    for i in range(len(s)):
+        if i != n:
+            a += s[i]
+    return a
 
-pattern = r"[A-Z]+@[A-Z]+"
 
-if re.search(pattern, string):
-    print("Found a match!")
-    
+text = input("Enter a string: ")
+n = int(input("Enter the index to remove: "))
+
+if 0 <= n < len(text):
+    result = remove(text, n)
+    print("Modified string:", result)
 else:
-    print("Not matched!")
+    print("Invalid index.")

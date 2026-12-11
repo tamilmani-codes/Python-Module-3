@@ -1,5 +1,4 @@
-def slice(string):
+x = ('p', 'y', 't', 'h', 'o', 'n', 3, 8, 10)
 
-    result = string[2:10:2]
-
-    print(f"The sliced string is '{result}'")
+print('n' in x)
+print(8 in x)

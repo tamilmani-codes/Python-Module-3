@@ -1,5 +1,6 @@
-tuple1 = (11,22,33,44,55)
+numbers = [10, 20, 30, 40, 50]
 
-tuple2 = tuple1[3:5]
+total = sum(numbers)
 
-print(tuple2)
+print("List:", numbers)
+print("Sum of all elements:", total)
